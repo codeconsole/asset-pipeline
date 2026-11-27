@@ -1,0 +1,218 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "asset-pipeline-bom",
+    "version": "5.3.0-grails9-preview.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "platform",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-grails",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-gsp",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-servlet",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-spring-boot",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "coffee-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "ember-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "handlebars-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "i18n-asset-pipeline-grails",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "jsx-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "less-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "sass-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "sass-dart-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "platform",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-grails",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-gsp",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-servlet",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-spring-boot",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "coffee-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "ember-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "handlebars-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "i18n-asset-pipeline-grails",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "jsx-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "less-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "sass-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "sass-dart-asset-pipeline",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        }
+      ]
+    }
+  ]
+}

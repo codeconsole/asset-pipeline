@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "asset-pipeline-core",
+    "version": "5.3.0-grails9-preview.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-core-5.3.0-grails9-preview.2.jar",
+          "url": "asset-pipeline-core-5.3.0-grails9-preview.2.jar",
+          "size": 961244,
+          "sha512": "51991ac9d347b9f58cf14bbddb1bb849f62330d63c27069c9bb3834f0764f3f24a4b5c302fdd7b2be8073c2444f6d9b78388eb103f9d24239cdb833adff05c2b",
+          "sha256": "d1ff2aca1d3336300a8b4ef7accc2b4e11a35125416bad4a5448eabbfd091db6",
+          "sha1": "fceee0d02c4aba6e2bef112dcfc496f320f4f909",
+          "md5": "11a625aa3af2ec86adf46ba83f35c4f8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-core-5.3.0-grails9-preview.2.jar",
+          "url": "asset-pipeline-core-5.3.0-grails9-preview.2.jar",
+          "size": 961244,
+          "sha512": "51991ac9d347b9f58cf14bbddb1bb849f62330d63c27069c9bb3834f0764f3f24a4b5c302fdd7b2be8073c2444f6d9b78388eb103f9d24239cdb833adff05c2b",
+          "sha256": "d1ff2aca1d3336300a8b4ef7accc2b4e11a35125416bad4a5448eabbfd091db6",
+          "sha1": "fceee0d02c4aba6e2bef112dcfc496f320f4f909",
+          "md5": "11a625aa3af2ec86adf46ba83f35c4f8"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-core-5.3.0-grails9-preview.2-javadoc.jar",
+          "url": "asset-pipeline-core-5.3.0-grails9-preview.2-javadoc.jar",
+          "size": 230468,
+          "sha512": "8642e643b1ed6d859f0cadcfeaba72aee7a97cad5ea7039b2b9073962043d731b87d78d36ebc3744e953e0a43aa3aff5e1dc0e486c131f3f30cefe3c5be4e712",
+          "sha256": "957d2ddffa3cffa0decd1a78bd66bd22a7be05e5259397e04f2fd331f646c15d",
+          "sha1": "26ca8a5e3c00d0e088043acf933731d24f23c67d",
+          "md5": "ebfc0e2368f44b257380f1c21c537ed9"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-core-5.3.0-grails9-preview.2-sources.jar",
+          "url": "asset-pipeline-core-5.3.0-grails9-preview.2-sources.jar",
+          "size": 769542,
+          "sha512": "91653f100a5dd39dca3f838ba9953ef40978c5b50d0b8da0db7d446b0f8aa4e9d3d40af0f155e290d34cc85160bfde83ab035033a6af6c1c6056b469910e024b",
+          "sha256": "da921c4bca457e957379b40aaff6fa3bd358960910c7ddadd3e83cc0f83f95df",
+          "sha1": "374d2b60b874bd976a7010a374f16bf809ec4652",
+          "md5": "29129a71815523dea1f202a07e8dc42f"
+        }
+      ]
+    }
+  ]
+}

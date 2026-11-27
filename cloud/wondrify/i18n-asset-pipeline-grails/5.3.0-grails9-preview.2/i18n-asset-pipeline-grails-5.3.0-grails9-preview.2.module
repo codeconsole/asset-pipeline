@@ -1,0 +1,398 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "i18n-asset-pipeline-grails",
+    "version": "5.3.0-grails9-preview.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.grails",
+          "module": "grails-bom",
+          "version": {
+            "requires": "9.0.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ],
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "4.2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-actuator",
+          "version": {
+            "requires": "4.2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-logging",
+          "version": {
+            "requires": "4.2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-tomcat",
+          "version": {
+            "requires": "4.2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.grails",
+          "module": "grails-core",
+          "version": {
+            "requires": "9.0.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.grails",
+          "module": "grails-web-boot",
+          "version": {
+            "requires": "9.0.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.grails",
+          "module": "grails-services",
+          "version": {
+            "requires": "9.0.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.grails",
+          "module": "grails-url-mappings",
+          "version": {
+            "requires": "9.0.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-grails",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "i18n-asset-pipeline-grails-5.3.0-grails9-preview.2.jar",
+          "url": "i18n-asset-pipeline-grails-5.3.0-grails9-preview.2.jar",
+          "size": 34556,
+          "sha512": "ad0cdbd2a39c6ab6b233bf089360050c2f0d03a2c7ab68c2675518425ca3913eaeda2f924cad72b6ce597ada42f31c662d2d73153788714eb2b682f62ac30a2e",
+          "sha256": "24ae4343efc40f39f73ad2380a6dd6c8c931fb368aca180cadec8e6899796cfc",
+          "sha1": "9e3d4823a056d91dbb5ddcfcb7fceffa8fe501ea",
+          "md5": "c0905ce3e78e1eedbbf3197c65501c1e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.grails",
+          "module": "grails-bom",
+          "version": {
+            "requires": "9.0.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ],
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "4.2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-actuator",
+          "version": {
+            "requires": "4.2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-logging",
+          "version": {
+            "requires": "4.2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-tomcat",
+          "version": {
+            "requires": "4.2.0"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.grails",
+          "module": "grails-core",
+          "version": {
+            "requires": "9.0.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.grails",
+          "module": "grails-web-boot",
+          "version": {
+            "requires": "9.0.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.grails",
+          "module": "grails-services",
+          "version": {
+            "requires": "9.0.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.grails",
+          "module": "grails-url-mappings",
+          "version": {
+            "requires": "9.0.0-SNAPSHOT"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-grails",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "i18n-asset-pipeline-grails-5.3.0-grails9-preview.2.jar",
+          "url": "i18n-asset-pipeline-grails-5.3.0-grails9-preview.2.jar",
+          "size": 34556,
+          "sha512": "ad0cdbd2a39c6ab6b233bf089360050c2f0d03a2c7ab68c2675518425ca3913eaeda2f924cad72b6ce597ada42f31c662d2d73153788714eb2b682f62ac30a2e",
+          "sha256": "24ae4343efc40f39f73ad2380a6dd6c8c931fb368aca180cadec8e6899796cfc",
+          "sha1": "9e3d4823a056d91dbb5ddcfcb7fceffa8fe501ea",
+          "md5": "c0905ce3e78e1eedbbf3197c65501c1e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "i18n-asset-pipeline-grails-5.3.0-grails9-preview.2-javadoc.jar",
+          "url": "i18n-asset-pipeline-grails-5.3.0-grails9-preview.2-javadoc.jar",
+          "size": 87070,
+          "sha512": "7b47f1a3c8f0d58080f723cd7774a42016c325ce6b9645df66a4f8345e781301f748f6dc768aff84d57f3d8acb2ee00ed9465af69536beb562b85d284c9b6c71",
+          "sha256": "e556eab351c580ea2b4bb262cf72f5820a3f0b5a0d230150b40a422e8f396e6b",
+          "sha1": "1e6e203e1c5ada25b0012b346cf64e684feab169",
+          "md5": "870337bf5681b10638c2cd1e165c2e64"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "i18n-asset-pipeline-grails-5.3.0-grails9-preview.2-sources.jar",
+          "url": "i18n-asset-pipeline-grails-5.3.0-grails9-preview.2-sources.jar",
+          "size": 17978,
+          "sha512": "41f0b9d4c9bcbe817f3c6f312c6d4c60016671841f94c1db07ca1799c18bb2f4013080e2c343b440fe99a8bdd887aef32f85efa7c48a8de9d0d7a99089a2358d",
+          "sha256": "756d9bd15fa96bfb571a9c8b941468b680dbc1a8df515bee038e389b056a65f4",
+          "sha1": "ad747c00482f5e6fb896eb0cd220e6a25981e416",
+          "md5": "65247525c8c51be3f498e1b40adaea9c"
+        }
+      ]
+    }
+  ]
+}

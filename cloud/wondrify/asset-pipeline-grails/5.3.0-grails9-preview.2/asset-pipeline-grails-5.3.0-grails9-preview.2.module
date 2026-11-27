@@ -1,0 +1,128 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "asset-pipeline-grails",
+    "version": "5.3.0-grails9-preview.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-grails-5.3.0-grails9-preview.2.jar",
+          "url": "asset-pipeline-grails-5.3.0-grails9-preview.2.jar",
+          "size": 137604,
+          "sha512": "fe40625322d6f3fd11f548eecf2c61470b4f5e074932f2818a443484c30a1e2985a6fa39e5cd1c568b34bdefc927ef3f004983f64cb83be315c705a769cce61f",
+          "sha256": "563ac0ccf7cb97ac74f15ee59255f3049628ad66389bd1b16d744028366bc37c",
+          "sha1": "a1e5ecaba409a12b48d561e5aa46660b3621c398",
+          "md5": "9ebe1dcff69338cc205ca1fda7a40ced"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "com.github.ben-manes.caffeine",
+          "module": "caffeine",
+          "version": {
+            "requires": "3.2.4"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "asset-pipeline-grails-5.3.0-grails9-preview.2.jar",
+          "url": "asset-pipeline-grails-5.3.0-grails9-preview.2.jar",
+          "size": 137604,
+          "sha512": "fe40625322d6f3fd11f548eecf2c61470b4f5e074932f2818a443484c30a1e2985a6fa39e5cd1c568b34bdefc927ef3f004983f64cb83be315c705a769cce61f",
+          "sha256": "563ac0ccf7cb97ac74f15ee59255f3049628ad66389bd1b16d744028366bc37c",
+          "sha1": "a1e5ecaba409a12b48d561e5aa46660b3621c398",
+          "md5": "9ebe1dcff69338cc205ca1fda7a40ced"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-grails-5.3.0-grails9-preview.2-javadoc.jar",
+          "url": "asset-pipeline-grails-5.3.0-grails9-preview.2-javadoc.jar",
+          "size": 150746,
+          "sha512": "39ad229e5d0eb7046e28b5ef0b8bcb692b11ed8f138dbdbe75ccbd85b88c98e4a34965f4b561beb6bde5c2a6062149f240b82dbb7b18b8b8096bf983e73bcc63",
+          "sha256": "d9098d2fc0d406c1cfbf1fca093d35090c669e5dfcea73b457c76ab220908156",
+          "sha1": "7193d0d80ce88fdc4e499c051f08df6138547667",
+          "md5": "d6c711495b5626d8b8f3de822d933816"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-grails-5.3.0-grails9-preview.2-sources.jar",
+          "url": "asset-pipeline-grails-5.3.0-grails9-preview.2-sources.jar",
+          "size": 51976,
+          "sha512": "1068792bb192554fa91fcc5a22b7aed7a7d3e4e42ccc2549e280e394d5abd52efcac2f1ca2b6a803c66491cb133939fa9dc6e031163f134ad7aa0995e2aa35ec",
+          "sha256": "4777b543c8d193bd91359e223808ecc583bfceb7e74244f3b3d9d5abbdb02e7b",
+          "sha1": "adadcd8794c1c4ebb7ddab7f52733e4babef4b37",
+          "md5": "0164b8aa34da86ebace5bcd3345c6299"
+        }
+      ]
+    }
+  ]
+}

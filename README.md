@@ -1,6 +1,6 @@
 # Temporary Maven repository: asset-pipeline Grails 9 preview
 
-This branch holds `cloud.wondrify:*:5.3.0-grails9-preview.1`, built from
+This branch holds `cloud.wondrify:*:5.3.0-grails9-preview.1` and `preview.2`, built from
 [`feat/grails-9-plugin-descriptor`](https://github.com/codeconsole/asset-pipeline/tree/feat/grails-9-plugin-descriptor)
 (wondrify/asset-pipeline#503) against apache/grails-core#17162.
 

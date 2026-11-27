@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "ember-asset-pipeline",
+    "version": "5.3.0-grails9-preview.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "org.mozilla",
+          "module": "rhino",
+          "version": {
+            "requires": "1.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ember-asset-pipeline-5.3.0-grails9-preview.2.jar",
+          "url": "ember-asset-pipeline-5.3.0-grails9-preview.2.jar",
+          "size": 1314987,
+          "sha512": "4b2b8e12d75b682c087b3d53e54c9d9509c87745a7520720fa275be318fe12be4e1a7305e158ba246ecb267af99d6220863f8dae45d379c0c59637e6e9484908",
+          "sha256": "59b494ff52c9e57de3f466fcb889bb5789dce99f5038f07b1a014a6c83e76925",
+          "sha1": "af6c83a9280ef633e5af08768dd4cd4676fd6532",
+          "md5": "5b37484248036166f0e9511f79fd57a9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.2"
+          }
+        },
+        {
+          "group": "org.mozilla",
+          "module": "rhino",
+          "version": {
+            "requires": "1.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ember-asset-pipeline-5.3.0-grails9-preview.2.jar",
+          "url": "ember-asset-pipeline-5.3.0-grails9-preview.2.jar",
+          "size": 1314987,
+          "sha512": "4b2b8e12d75b682c087b3d53e54c9d9509c87745a7520720fa275be318fe12be4e1a7305e158ba246ecb267af99d6220863f8dae45d379c0c59637e6e9484908",
+          "sha256": "59b494ff52c9e57de3f466fcb889bb5789dce99f5038f07b1a014a6c83e76925",
+          "sha1": "af6c83a9280ef633e5af08768dd4cd4676fd6532",
+          "md5": "5b37484248036166f0e9511f79fd57a9"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ember-asset-pipeline-5.3.0-grails9-preview.2-javadoc.jar",
+          "url": "ember-asset-pipeline-5.3.0-grails9-preview.2-javadoc.jar",
+          "size": 35581,
+          "sha512": "782e0823163cc14191fe0ec27c11db49a3516b18175e96c847fa74006dfb101e520d9f992f7605c2f867ee676351a7d34822e3a302bd59eb1511406a49f0e8fb",
+          "sha256": "db7ea04e6ee9b634983b917ddbfd86d150c2216ffb8fd2936e89fb55bd3af5b8",
+          "sha1": "8c087f9860b93458e6406b8cb6bd19003230e4d6",
+          "md5": "4fc01dc456e12e5edb2857b8f742c2d2"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ember-asset-pipeline-5.3.0-grails9-preview.2-sources.jar",
+          "url": "ember-asset-pipeline-5.3.0-grails9-preview.2-sources.jar",
+          "size": 1310543,
+          "sha512": "3450b336fc3c0561918881de7bec262de205c540e23be9ce2d14a384985793ff8c5cae0f7774532980e58881167bd3dde06480d1be88f62aad6495f263b71b0c",
+          "sha256": "a5a87e36fcf3f6b9e62065e1a4c0d2d6c39b7496268c3373ac5a13616f514bbf",
+          "sha1": "c80c582bc144d85ccc25168e53ce5f947847355a",
+          "md5": "c8ce483b6aff92eb936b46a4f5e733c0"
+        }
+      ]
+    }
+  ]
+}
