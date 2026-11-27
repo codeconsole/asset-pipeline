@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- This module was also published with a richer model, Gradle metadata,  -->
+  <!-- which should be used instead. Do not delete the following line which  -->
+  <!-- is to indicate to Gradle or any Gradle module metadata file consumer  -->
+  <!-- that they should prefer consuming it instead. -->
+  <!-- do_not_remove: published-with-gradle-metadata -->
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>cloud.wondrify</groupId>
+  <artifactId>less-asset-pipeline</artifactId>
+  <version>5.3.0-grails9-preview.1</version>
+  <name>less-asset-pipeline</name>
+  <description>Provides LESS Compiling support for the Asset-Pipeline library.</description>
+  <url>http://www.asset-pipeline.com</url>
+  <licenses>
+    <license>
+      <name>The Apache Software License, Version 2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>davydotcom</id>
+      <name>David Estes</name>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git@github.com:wondrify/asset-pipeline.git</connection>
+    <developerConnection>scm:git@github.com:wondrify/asset-pipeline.git</developerConnection>
+    <url>https://github.com/wondrify/asset-pipeline</url>
+  </scm>
+  <issueManagement>
+    <system>GitHub Issues</system>
+    <url>https://github.com/wondrify/asset-pipeline/issues</url>
+  </issueManagement>
+  <dependencies>
+    <dependency>
+      <groupId>cloud.wondrify</groupId>
+      <artifactId>asset-pipeline-core</artifactId>
+      <version>5.3.0-grails9-preview.1</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.mozilla</groupId>
+      <artifactId>rhino</artifactId>
+      <version>1.9.1</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.github.sommeri</groupId>
+      <artifactId>less4j</artifactId>
+      <version>1.17.2</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.google.protobuf</groupId>
+      <artifactId>protobuf-java</artifactId>
+      <version>3.25.9</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.github.sommeri</groupId>
+      <artifactId>less4j-javascript</artifactId>
+      <version>0.0.1</version>
+      <scope>runtime</scope>
+      <exclusions>
+        <exclusion>
+          <groupId>ro.isdc.wro4j</groupId>
+          <artifactId>rhino</artifactId>
+        </exclusion>
+      </exclusions>
+    </dependency>
+  </dependencies>
+</project>

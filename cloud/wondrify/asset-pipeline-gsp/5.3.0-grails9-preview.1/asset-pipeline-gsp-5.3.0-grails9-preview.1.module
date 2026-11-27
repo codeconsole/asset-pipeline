@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "asset-pipeline-gsp",
+    "version": "5.3.0-grails9-preview.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-grails",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "asset-pipeline-gsp-5.3.0-grails9-preview.1.jar",
+          "url": "asset-pipeline-gsp-5.3.0-grails9-preview.1.jar",
+          "size": 5146,
+          "sha512": "2812c8fa9b0a096b399192f8ce14cd370d62d0fd42acc41c9ba87c85127ebf7225accf12256319a636c811fb5ffcf452cd6ef22d9085ba71ab13fe4ba887a567",
+          "sha256": "92c03f7fd43a100b699c41384d34832fcc363ed2c552440eae5c4e99810a5c44",
+          "sha1": "13b479e9335fc721fa4a9756148f50a548d278d6",
+          "md5": "573cdd83871ff982b3f6b905b68b9786"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-grails",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "asset-pipeline-gsp-5.3.0-grails9-preview.1.jar",
+          "url": "asset-pipeline-gsp-5.3.0-grails9-preview.1.jar",
+          "size": 5146,
+          "sha512": "2812c8fa9b0a096b399192f8ce14cd370d62d0fd42acc41c9ba87c85127ebf7225accf12256319a636c811fb5ffcf452cd6ef22d9085ba71ab13fe4ba887a567",
+          "sha256": "92c03f7fd43a100b699c41384d34832fcc363ed2c552440eae5c4e99810a5c44",
+          "sha1": "13b479e9335fc721fa4a9756148f50a548d278d6",
+          "md5": "573cdd83871ff982b3f6b905b68b9786"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-gsp-5.3.0-grails9-preview.1-javadoc.jar",
+          "url": "asset-pipeline-gsp-5.3.0-grails9-preview.1-javadoc.jar",
+          "size": 63717,
+          "sha512": "60975e51d74b21b665c98ec089073cc40112c488f405950b60dca555eb0f0d3db30f115455fa559443912fbf1cec316ead367ba597be4b09639b7f3a6270f4be",
+          "sha256": "8e620fdc19b2e67f99098075ecf6c777974e87d78f53ad406bdf03e370a3e98c",
+          "sha1": "648a7cbf8d4ba042fb5dd866c67abe46ed875887",
+          "md5": "c28e95fff5283b2cc6e2a7df86551236"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-gsp-5.3.0-grails9-preview.1-sources.jar",
+          "url": "asset-pipeline-gsp-5.3.0-grails9-preview.1-sources.jar",
+          "size": 5302,
+          "sha512": "57bbb243fdedafc12fc3dca393f75f239fa41b8dcd75d1d8db3d2f915f700a94a5b3e7dc77fd891dcbe9ef6f94de042ec4a726d93b2dfdcf602b8d10cd3d4801",
+          "sha256": "a3c141136f1c16452fd0a3fe9e8daa274ecc6abf6f0a62f67d458af60487753c",
+          "sha1": "a02497ee70454d0e1b64871a4b4241c343ed5e4f",
+          "md5": "48b78a74ba947a94356a5024bd8123d2"
+        }
+      ]
+    }
+  ]
+}

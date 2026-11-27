@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "coffee-asset-pipeline",
+    "version": "5.3.0-grails9-preview.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        },
+        {
+          "group": "org.mozilla",
+          "module": "rhino",
+          "version": {
+            "requires": "1.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "coffee-asset-pipeline-5.3.0-grails9-preview.1.jar",
+          "url": "coffee-asset-pipeline-5.3.0-grails9-preview.1.jar",
+          "size": 108070,
+          "sha512": "e5dc24e678171e087c5d7d8a2f5024344f69fa9e3fc3fb88eec49d9db2e9c433b213fb5a7dbde61314832e442ea4eb7e4bfd447fe1bce87eb41d0b471ca72069",
+          "sha256": "618977cd0ac8922aa234a798d78859a9f53b9b5b867d3fbf654819d211d86114",
+          "sha1": "9746f110d94a243a240f23892882c2ad2b6edc84",
+          "md5": "b77a6d35ec681a219a81e3adb17770b9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        },
+        {
+          "group": "org.mozilla",
+          "module": "rhino",
+          "version": {
+            "requires": "1.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "coffee-asset-pipeline-5.3.0-grails9-preview.1.jar",
+          "url": "coffee-asset-pipeline-5.3.0-grails9-preview.1.jar",
+          "size": 108070,
+          "sha512": "e5dc24e678171e087c5d7d8a2f5024344f69fa9e3fc3fb88eec49d9db2e9c433b213fb5a7dbde61314832e442ea4eb7e4bfd447fe1bce87eb41d0b471ca72069",
+          "sha256": "618977cd0ac8922aa234a798d78859a9f53b9b5b867d3fbf654819d211d86114",
+          "sha1": "9746f110d94a243a240f23892882c2ad2b6edc84",
+          "md5": "b77a6d35ec681a219a81e3adb17770b9"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "coffee-asset-pipeline-5.3.0-grails9-preview.1-javadoc.jar",
+          "url": "coffee-asset-pipeline-5.3.0-grails9-preview.1-javadoc.jar",
+          "size": 32846,
+          "sha512": "37b3c3d01f9be6ecadd3fee4e9b9e154e8a2bbaa222b9456bed83e298a518d925b8dd99cca6b966e3aed834d08f223427a957c3aa03c3ad1fb3e379491ff8ccb",
+          "sha256": "c9c9f5e498927a2e62c07724e7b8c32b0a536985c291650f01b652a8f0a4c38d",
+          "sha1": "f677416dbdb89f54793d6e9fa395ac8ce860ff1d",
+          "md5": "875622271a8262093841a76d11430313"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "coffee-asset-pipeline-5.3.0-grails9-preview.1-sources.jar",
+          "url": "coffee-asset-pipeline-5.3.0-grails9-preview.1-sources.jar",
+          "size": 106549,
+          "sha512": "ce4d6faaba5ce3711f3173d5fbce4e3f8190e23e8f679b643ac8f22b664f2dc60f7a2bf28a07a4c1ada1e822ebcb566787ffdb9a4ec8e9a44d2d941198bd5329",
+          "sha256": "0a84a2d6e39f2a65ce7fa6dc87abfbc706c232139ad8c297a26fd0c0fa640b9a",
+          "sha1": "48b502f86cfd515f62d69b4471fc25ccf3dc8a9a",
+          "md5": "d9edc34813f92564cf20435dacf6aee5"
+        }
+      ]
+    }
+  ]
+}

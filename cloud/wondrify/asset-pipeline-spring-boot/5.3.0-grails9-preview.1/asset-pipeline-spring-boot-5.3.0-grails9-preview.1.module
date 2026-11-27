@@ -1,0 +1,174 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "asset-pipeline-spring-boot",
+    "version": "5.3.0-grails9-preview.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-servlet",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "asset-pipeline-spring-boot-5.3.0-grails9-preview.1.jar",
+          "url": "asset-pipeline-spring-boot-5.3.0-grails9-preview.1.jar",
+          "size": 47837,
+          "sha512": "646031e764b30816427ac32149908d4a3c5d3ce91307daae4abba2298d05618d4b1d9c273a07bee5382bc042dac850d692d7154202ea5b6898c8a872293fb167",
+          "sha256": "50db0a580bceb308cff1d632e31f18cdbc419c1b196a0696c7373975c6fdd866",
+          "sha1": "389046d524a62a8dea27b02cc5ebbbb3b994b9c5",
+          "md5": "fe2edde5cd34786a69476a73fc107dc1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "7.0.9"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "7.0.9"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "7.0.9"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "7.0.9"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "4.1.1"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "4.1.1"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-servlet",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "asset-pipeline-spring-boot-5.3.0-grails9-preview.1.jar",
+          "url": "asset-pipeline-spring-boot-5.3.0-grails9-preview.1.jar",
+          "size": 47837,
+          "sha512": "646031e764b30816427ac32149908d4a3c5d3ce91307daae4abba2298d05618d4b1d9c273a07bee5382bc042dac850d692d7154202ea5b6898c8a872293fb167",
+          "sha256": "50db0a580bceb308cff1d632e31f18cdbc419c1b196a0696c7373975c6fdd866",
+          "sha1": "389046d524a62a8dea27b02cc5ebbbb3b994b9c5",
+          "md5": "fe2edde5cd34786a69476a73fc107dc1"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-spring-boot-5.3.0-grails9-preview.1-javadoc.jar",
+          "url": "asset-pipeline-spring-boot-5.3.0-grails9-preview.1-javadoc.jar",
+          "size": 49132,
+          "sha512": "0255bb3dd170a0c60a54c124d062c7a0490a41667e850a111fa16dd0cc4a1bbf8b8c18432d8a7698b9c48eec481785b2fb1e9de8cdac7894ce71487d99d01385",
+          "sha256": "207d6bf6dcbc3e7d35648da593efcf988d8e508a6d303fc601c0df959f7be6f6",
+          "sha1": "66d55ad8ce3ac83f299437b95f7afa0b31186512",
+          "md5": "66cd8ffde78a120273db8fa0f2ef82f7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-spring-boot-5.3.0-grails9-preview.1-sources.jar",
+          "url": "asset-pipeline-spring-boot-5.3.0-grails9-preview.1-sources.jar",
+          "size": 11619,
+          "sha512": "d8401bbf33b0c5da6ec23522adbb30a731f8f95d2c3244dd6f2e65f7c295cde7a14beeaec207a962bacc0837c00e1585312e31298e4965248aca8999036b41ba",
+          "sha256": "c79485c53406f23dc59d97b6221842575e4e5c718b3bef17a12291ba05608039",
+          "sha1": "f9659f5fe8dd7d412639fcda7af38767a5961253",
+          "md5": "c0b37541867aa955c9ee5a5aa2f024a2"
+        }
+      ]
+    }
+  ]
+}

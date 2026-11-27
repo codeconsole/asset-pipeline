@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "asset-pipeline-servlet",
+    "version": "5.3.0-grails9-preview.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        },
+        {
+          "group": "jakarta.servlet",
+          "module": "jakarta.servlet-api",
+          "version": {
+            "requires": "6.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "asset-pipeline-servlet-5.3.0-grails9-preview.1.jar",
+          "url": "asset-pipeline-servlet-5.3.0-grails9-preview.1.jar",
+          "size": 18027,
+          "sha512": "56e6091eb20077cd0661f795f04724110f3ed4edfeb57bb4fd6464bd2df2be872cda155b2742b0716c5b360993bb25867933c218c7f85839a3231cf6939b9da9",
+          "sha256": "46c22215da0acdcbd332fbddec7247014dbb0ec46fe1e028dd0184fe41505a40",
+          "sha1": "0e7e0de714f9683f8591ee201a30da1cc6289d1a",
+          "md5": "49fd2be431914128c8b3b358e6b71795"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.groovy",
+          "module": "groovy",
+          "version": {
+            "requires": "5.1.3"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails9-preview.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "asset-pipeline-servlet-5.3.0-grails9-preview.1.jar",
+          "url": "asset-pipeline-servlet-5.3.0-grails9-preview.1.jar",
+          "size": 18027,
+          "sha512": "56e6091eb20077cd0661f795f04724110f3ed4edfeb57bb4fd6464bd2df2be872cda155b2742b0716c5b360993bb25867933c218c7f85839a3231cf6939b9da9",
+          "sha256": "46c22215da0acdcbd332fbddec7247014dbb0ec46fe1e028dd0184fe41505a40",
+          "sha1": "0e7e0de714f9683f8591ee201a30da1cc6289d1a",
+          "md5": "49fd2be431914128c8b3b358e6b71795"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-servlet-5.3.0-grails9-preview.1-javadoc.jar",
+          "url": "asset-pipeline-servlet-5.3.0-grails9-preview.1-javadoc.jar",
+          "size": 44378,
+          "sha512": "a9ea5e32f02a31b09edc6396ee3d343e93792d726150c8a172fa48db1acc941f506a0c56f7d60d60c4e27c56417f705ebf14b1bcc0a6f12354806f70f0511035",
+          "sha256": "c13aa0b6649a35b222dd15cd85d1339c7f3a4c7cc6b7ea7c3513f419a530f54a",
+          "sha1": "c586f7e44269c48250c2a59bc92ad9e3db9ba3fc",
+          "md5": "1cebb5c2c01371eaa0330092522efd20"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-servlet-5.3.0-grails9-preview.1-sources.jar",
+          "url": "asset-pipeline-servlet-5.3.0-grails9-preview.1-sources.jar",
+          "size": 14899,
+          "sha512": "bf790553ce4cbec7235855e3e6aa5e1faf622835dfd3938ae51198c74089d3f4ba505abb3a0a2f5ad646667aedb88a0962378bca24d3914887f48b7739aeef09",
+          "sha256": "2efdbbefa742ae87d27dee23740b50e5dbf7bd0a960e6eb2b3673208db584fe6",
+          "sha1": "f917912b6ceeb4d196bc4b7fab60bff13b6d79fa",
+          "md5": "986fcfaea2a9c274678ab8afc0d94fac"
+        }
+      ]
+    }
+  ]
+}
