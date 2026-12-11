@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "sass-dart-asset-pipeline",
+    "version": "5.3.0-grails10-preview.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails10-preview.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sass-dart-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "url": "sass-dart-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "size": 718623,
+          "sha512": "6ffd678a6694c9d4590b1401a46becd74f1f9d2e271f76edc78f56d05edd92388ed3a35c65a236a542ea1ea72b6cd088e1387c129b6d4d45ac70182692191649",
+          "sha256": "a532edcf442e7ca217fda3e7aa96381df034f001552792a8da1bd6e71655824c",
+          "sha1": "ab37b994bf838acc11a5bd5a5b2c81b44d2ca040",
+          "md5": "d777091407851cfedc4cbe64b4f67c0d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.caoccao.javet",
+          "module": "javet",
+          "version": {
+            "requires": "5.0.10"
+          }
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails10-preview.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sass-dart-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "url": "sass-dart-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "size": 718623,
+          "sha512": "6ffd678a6694c9d4590b1401a46becd74f1f9d2e271f76edc78f56d05edd92388ed3a35c65a236a542ea1ea72b6cd088e1387c129b6d4d45ac70182692191649",
+          "sha256": "a532edcf442e7ca217fda3e7aa96381df034f001552792a8da1bd6e71655824c",
+          "sha1": "ab37b994bf838acc11a5bd5a5b2c81b44d2ca040",
+          "md5": "d777091407851cfedc4cbe64b4f67c0d"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sass-dart-asset-pipeline-5.3.0-grails10-preview.1-javadoc.jar",
+          "url": "sass-dart-asset-pipeline-5.3.0-grails10-preview.1-javadoc.jar",
+          "size": 42279,
+          "sha512": "bf894e82d0a29988405cd3cec9859a3fef0603224b55499a517bb0786f66e109d380640f2a603577130e2c724e884843658b58bf506a04be52f87d5fedde3d78",
+          "sha256": "d035e54c93ffdf43be1ee2e831053cb822157d71b6edbe584d823991fa09b333",
+          "sha1": "6e45fdc73d4dbf89f5ac7adcb0c5f4332ccc9ee4",
+          "md5": "a8dd15fe7be75d9ed709b7661b5927d8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sass-dart-asset-pipeline-5.3.0-grails10-preview.1-sources.jar",
+          "url": "sass-dart-asset-pipeline-5.3.0-grails10-preview.1-sources.jar",
+          "size": 710873,
+          "sha512": "a815134c8bdce37f16b3e7b20d18fd94905ede5f05b3161727f1a838ecf92d6edd97517e4731945fbb72e22d86dd19e1a85813089e81749eadf11cfa56ea6c82",
+          "sha256": "bb34861453976dd37fc201640b3e889045effc785338fbf41ddd2648651c2843",
+          "sha1": "73361fe49bd29cd751c8747fe0dce61f159110aa",
+          "md5": "7d896345032a839a5f178c4e82feae72"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "asset-pipeline-grails",
+    "version": "5.3.0-grails10-preview.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-grails-5.3.0-grails10-preview.1.jar",
+          "url": "asset-pipeline-grails-5.3.0-grails10-preview.1.jar",
+          "size": 137624,
+          "sha512": "29657eca4f9aabe5191bcb3b9a8f9a0430e191752c653d407fd9b7aa111650d6ef0c7935422df1b261e40405df2aff8327529150816389c5f5d43088d51fd889",
+          "sha256": "45779c8bf3fa791546fc2d5f90ab8edb2ccbef277e214c9b230989c740b5adc7",
+          "sha1": "99edf5c1ea0dc040ad57f975821a181e1c659947",
+          "md5": "6c2477c64f0061272986cdcd59488c8d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails10-preview.1"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        },
+        {
+          "group": "com.github.ben-manes.caffeine",
+          "module": "caffeine",
+          "version": {
+            "requires": "3.2.4"
+          },
+          "excludes": [
+            {
+              "group": "org.slf4j",
+              "module": "slf4j-simple"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "asset-pipeline-grails-5.3.0-grails10-preview.1.jar",
+          "url": "asset-pipeline-grails-5.3.0-grails10-preview.1.jar",
+          "size": 137624,
+          "sha512": "29657eca4f9aabe5191bcb3b9a8f9a0430e191752c653d407fd9b7aa111650d6ef0c7935422df1b261e40405df2aff8327529150816389c5f5d43088d51fd889",
+          "sha256": "45779c8bf3fa791546fc2d5f90ab8edb2ccbef277e214c9b230989c740b5adc7",
+          "sha1": "99edf5c1ea0dc040ad57f975821a181e1c659947",
+          "md5": "6c2477c64f0061272986cdcd59488c8d"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-grails-5.3.0-grails10-preview.1-javadoc.jar",
+          "url": "asset-pipeline-grails-5.3.0-grails10-preview.1-javadoc.jar",
+          "size": 150763,
+          "sha512": "1ee07d42a1d9111bec2a98435481890b73f6662627525a91a745f4e061ff5552aef65455a6103bff49419256e2c28a7988928bd52bb38a78c7b5a08c1d62e71f",
+          "sha256": "f96562c8dfbaebcd081a8acd35bb6954ba64bfc749c9a72cec3816582249e038",
+          "sha1": "fcb3f19b8d2c2668cb5ac15e32be8460114b9f14",
+          "md5": "a9f3e4b23fa916db0822d90625691662"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "asset-pipeline-grails-5.3.0-grails10-preview.1-sources.jar",
+          "url": "asset-pipeline-grails-5.3.0-grails10-preview.1-sources.jar",
+          "size": 52291,
+          "sha512": "42ed3767dfbf12ff425b7a51f998c65388c13787b920f552120aa2aa93b0334d22ecf01499eae6e95d137abd105c1738c287d5b3bb0663b3c7cec04096ca064a",
+          "sha256": "10e3e270d722ef0ccf4a2aac126dc58886f4a0ab56ae96c6ffca882e12ad1b75",
+          "sha1": "bdc4bf7848d7422fba0135c24f2805f7f4c30e24",
+          "md5": "ab885ab9ff0f8db98a6df6677f8530ca"
+        }
+      ]
+    }
+  ]
+}

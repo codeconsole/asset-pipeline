@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "handlebars-asset-pipeline",
+    "version": "5.3.0-grails10-preview.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails10-preview.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "handlebars-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "url": "handlebars-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "size": 62247,
+          "sha512": "b4b7c079eb1fd110b025c9f5a07deae830c56554c5ea1bed793f9a4fa166ae815769f7b4a7aa2113f41a10fa1f9a14f607b442f3a72c8b02527ea4f74ea0cf89",
+          "sha256": "358bc21abf40c2fa6254d82b14ace7d757c87fe7e15b0e0bff92f3ec2a9d29b3",
+          "sha1": "fe2523ffbd78f1030e805769ccd85a074c848ec5",
+          "md5": "e4e618d6fa9710d31070366c2dcb9abb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails10-preview.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "handlebars-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "url": "handlebars-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "size": 62247,
+          "sha512": "b4b7c079eb1fd110b025c9f5a07deae830c56554c5ea1bed793f9a4fa166ae815769f7b4a7aa2113f41a10fa1f9a14f607b442f3a72c8b02527ea4f74ea0cf89",
+          "sha256": "358bc21abf40c2fa6254d82b14ace7d757c87fe7e15b0e0bff92f3ec2a9d29b3",
+          "sha1": "fe2523ffbd78f1030e805769ccd85a074c848ec5",
+          "md5": "e4e618d6fa9710d31070366c2dcb9abb"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "handlebars-asset-pipeline-5.3.0-grails10-preview.1-javadoc.jar",
+          "url": "handlebars-asset-pipeline-5.3.0-grails10-preview.1-javadoc.jar",
+          "size": 32626,
+          "sha512": "4973c8cc0551ec9c5199e14c038b5dbd2549f3ca50145b69173e51656af47b05bd95489e84c2919b0476c55140f057bbde6e152513e6bc64e290cf3447f9ce22",
+          "sha256": "814d534bc59973b1a0582120c34a4a460592d23d686d75b9cd6e9363795b6fe7",
+          "sha1": "8abe3300d3d5145150431a522267df1e55c58818",
+          "md5": "bf218ef7c92906090b9ccfd2215e9abd"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "handlebars-asset-pipeline-5.3.0-grails10-preview.1-sources.jar",
+          "url": "handlebars-asset-pipeline-5.3.0-grails10-preview.1-sources.jar",
+          "size": 58975,
+          "sha512": "96cdfff9f23c55ac2a641b274b91a5d8a1c880aa5142a5c118b350d59a4e3b670ff73a527dc98bb883313fcaf367873e6999cc16f9309d3f9ab27d5ebea121aa",
+          "sha256": "e1195d98cc2d1dbc2ff145c5eb46975804c4bfeb97efe0a524ad8e21e723ba45",
+          "sha1": "59fd87f73382b3546cac8346d56fa536de13a3d6",
+          "md5": "7ce7ed01a08ca0d6f6607e54af335a1d"
+        }
+      ]
+    }
+  ]
+}

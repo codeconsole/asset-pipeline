@@ -1,0 +1,173 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.wondrify",
+    "module": "less-asset-pipeline",
+    "version": "5.3.0-grails10-preview.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails10-preview.1"
+          }
+        },
+        {
+          "group": "org.mozilla",
+          "module": "rhino",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "com.github.sommeri",
+          "module": "less4j",
+          "version": {
+            "requires": "1.17.2"
+          }
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-java",
+          "version": {
+            "requires": "3.25.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "less-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "url": "less-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "size": 257643,
+          "sha512": "71d0d1c97f897fb6a4ff57dc0082d109fd52367c5cec1b296b8626fcbd5cc6961a6fb785519305fd0f692eceab121e57250b6cc4d3b500e74f717e12be9676ed",
+          "sha256": "6e197d349f67b3a55468178adf7b0c01529b78bd280eb254aa8e89e0cdb90cf4",
+          "sha1": "9c427d5b7284ea7dee14a5151e3ef56e81512d13",
+          "md5": "94ffde38207939c0bb6d91154bd0aa6e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.sommeri",
+          "module": "less4j-javascript",
+          "version": {
+            "requires": "0.0.1"
+          },
+          "excludes": [
+            {
+              "group": "ro.isdc.wro4j",
+              "module": "rhino"
+            }
+          ]
+        },
+        {
+          "group": "cloud.wondrify",
+          "module": "asset-pipeline-core",
+          "version": {
+            "requires": "5.3.0-grails10-preview.1"
+          }
+        },
+        {
+          "group": "org.mozilla",
+          "module": "rhino",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "com.github.sommeri",
+          "module": "less4j",
+          "version": {
+            "requires": "1.17.2"
+          }
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-java",
+          "version": {
+            "requires": "3.25.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "less-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "url": "less-asset-pipeline-5.3.0-grails10-preview.1.jar",
+          "size": 257643,
+          "sha512": "71d0d1c97f897fb6a4ff57dc0082d109fd52367c5cec1b296b8626fcbd5cc6961a6fb785519305fd0f692eceab121e57250b6cc4d3b500e74f717e12be9676ed",
+          "sha256": "6e197d349f67b3a55468178adf7b0c01529b78bd280eb254aa8e89e0cdb90cf4",
+          "sha1": "9c427d5b7284ea7dee14a5151e3ef56e81512d13",
+          "md5": "94ffde38207939c0bb6d91154bd0aa6e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "less-asset-pipeline-5.3.0-grails10-preview.1-javadoc.jar",
+          "url": "less-asset-pipeline-5.3.0-grails10-preview.1-javadoc.jar",
+          "size": 39200,
+          "sha512": "3ccc063e5a74aeb8a3b4a347503dd85a94784332f123b1c2d7e2838963881adee01188e7cbbbdcd8ef8b8b3f0d0b7e7fce0edf0e53baef127d7183a7249bb711",
+          "sha256": "2af42fa43302811e81e7e79c110ae1bf551b40cc0a1b54d24ff48bb153e21b68",
+          "sha1": "207f6e6b6d7a68570205dee892f3ce96ffccf463",
+          "md5": "583c20085b501e2260351f5e461bac0c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "less-asset-pipeline-5.3.0-grails10-preview.1-sources.jar",
+          "url": "less-asset-pipeline-5.3.0-grails10-preview.1-sources.jar",
+          "size": 246194,
+          "sha512": "18ae243eab9dc24ec1f5395eb64ccace75cb84c6be09e25588c4e0c9f630b518f2f0102930e452b83a7f11462e78ea19a61beb8cb1e594f4384309542c1c1f3f",
+          "sha256": "559819c2797a2712ab51c59500df31733e5f6e997af25ad98159dbaea4db653a",
+          "sha1": "e8cb3696e61c62ff2231554b994d89bea22f1a8d",
+          "md5": "2fc4529015b1e7b0da9c3472f6ceb098"
+        }
+      ]
+    }
+  ]
+}
